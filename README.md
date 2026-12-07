@@ -1,3 +1,5 @@
+## Project Objective
+To understand how REST APIs enable applications to communicate and manage structured data through standard HTTP methods.
 # CRM API Testing & Data Management with Postman
 
 ## Project Overview
@@ -11,6 +13,8 @@ The project explores how applications retrieve, create, update, and delete data 
 - JSON
 - HTTP Methods
 - JSONPlaceholder
+
+- API Base URL: https://jsonplaceholder.typicode.com
 
 ## API Operations Practised
 
@@ -44,5 +48,8 @@ This project did not establish a live integration with HubSpot.
 
 ## Learning Outcome
 Developed foundational practical experience in REST API testing and understanding how API operations support CRM data management and application integrations.
+
+## Testing Evidence
+Postman screenshots demonstrating GET, POST, and DELETE requests are included in this repository.
 
 
