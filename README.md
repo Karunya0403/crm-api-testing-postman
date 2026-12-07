@@ -48,10 +48,10 @@ Developed foundational practical experience in REST API testing and understandin
 ## Postman Screenshots
 
 ### GET Request — Retrieve Users
-![GET Request](screenshots/01-get-request.png)
+![GET Request](get readme.png)
 
 ### POST Request — Create User
-![POST Request](screenshots/02-post-request.png)
+![POST Request](post readme.png)
 
 ### DELETE Request — Delete User
-![DELETE Request](screenshots/03-delete-request.png)
+![DELETE Request](delete readme.png)
