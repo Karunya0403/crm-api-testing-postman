@@ -45,4 +45,13 @@ This project did not establish a live integration with HubSpot.
 ## Learning Outcome
 Developed foundational practical experience in REST API testing and understanding how API operations support CRM data management and application integrations.
 
+## Postman Screenshots
 
+### GET Request — Retrieve Users
+![GET Request](screenshots/01-get-request.png)
+
+### POST Request — Create User
+![POST Request](screenshots/02-post-request.png)
+
+### DELETE Request — Delete User
+![DELETE Request](screenshots/03-delete-request.png)
